@@ -8,14 +8,14 @@ const TuesdayMensStandings = () => {
   const scheduleUrl = "https://docs.google.com/document/d/1tHCF3MQefo87yojhsNTBVc0yxKHooW1PjKQ6mv0VlkU/edit?usp=sharing";
 
   const rawStandings = [
-    { team: "Blue Lock", points: 2, wins: 0, losses: 3, draws: 2, ps: 9, psa: 15, psd: -6, played: 5 },
-    { team: "The Collective", points: 9, wins: 3, losses: 2, draws: 0, ps: 14, psa: 13, psd: 1, played: 5 },
-    { team: "The Paulers", points: 6, wins: 2, losses: 3, draws: 0, ps: 11, psa: 18, psd: -7, played: 5 },
-    { team: "Piggy Pigs FC", points: 12, wins: 4, losses: 1, draws: 0, ps: 19, psa: 7, psd: 12, played: 5 },
-    { team: "Phantom XI", points: 1, wins: 0, losses: 3, draws: 1, ps: 5, psa: 14, psd: -9, played: 4 },
-    { team: "Venator CF", points: 7, wins: 2, losses: 2, draws: 1, ps: 9, psa: 9, psd: 0, played: 5 },
-    { team: "Real CF Lyons", points: 13, wins: 4, losses: 0, draws: 1, ps: 18, psa: 4, psd: 14, played: 5 },
-    { team: "Big Dawgs FC", points: 13, wins: 4, losses: 0, draws: 1, ps: 14, psa: 5, psd: 9, played: 5 },
+    { team: "Big Dawgs FC", points: 16, wins: 5, losses: 0, draws: 1, ps: 15, psa: 5, psd: 10, played: 6 },
+    { team: "Real CF Lyons", points: 14, wins: 4, losses: 0, draws: 2, ps: 21, psa: 7, psd: 14, played: 6 },
+    { team: "Piggy Pigs FC", points: 13, wins: 4, losses: 1, draws: 1, ps: 22, psa: 10, psd: 12, played: 6 },
+    { team: "The Collective", points: 12, wins: 4, losses: 2, draws: 0, ps: 17, psa: 15, psd: 2, played: 6 },
+    { team: "Venator CF", points: 10, wins: 3, losses: 2, draws: 1, ps: 10, psa: 9, psd: 1, played: 6 },
+    { team: "The Paulers", points: 6, wins: 2, losses: 4, draws: 0, ps: 11, psa: 19, psd: -8, played: 6 },
+    { team: "Blue Lock", points: 2, wins: 0, losses: 4, draws: 2, ps: 9, psa: 16, psd: -7, played: 6 },
+    { team: "Phantom XI", points: 1, wins: 0, losses: 4, draws: 1, ps: 7, psa: 17, psd: -10, played: 5 },
     { team: "Lions United", points: 0, wins: 0, losses: 5, draws: 0, ps: 5, psa: 17, psd: -12, played: 5 },
   ];
 
