@@ -96,12 +96,46 @@ const Seasons = () => {
 
         <div className="mt-12">
           <h3 className="text-2xl font-bold text-center text-blue-700 mb-8">Upcoming Sessions</h3>
-          <div className="max-w-2xl mx-auto text-center">
-            <Card className="border-blue-200">
-              <CardContent className="py-12">
+          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <Card className="text-center hover:shadow-lg transition-shadow duration-300 border-blue-200">
+              <CardHeader>
                 <Trophy className="w-16 h-16 text-blue-600 mx-auto mb-4" />
-                <p className="text-2xl font-bold text-blue-800">To be announced</p>
-                <p className="text-gray-600 mt-2">Check back soon for upcoming season details!</p>
+                <CardTitle className="text-xl text-blue-700">Tuesday Men's Open</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="bg-blue-50 p-4 rounded-lg text-blue-700 space-y-1">
+                  <p className="text-blue-800 font-semibold mb-2">Starting April 6th</p>
+                  <p><strong>Format:</strong> Men's 11v11</p>
+                  <p><strong>Location:</strong> TBD</p>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-shadow duration-300 border-blue-200">
+              <CardHeader>
+                <Trophy className="w-16 h-16 text-blue-600 mx-auto mb-4" />
+                <CardTitle className="text-xl text-blue-700">Thursday Coed Open</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="bg-blue-50 p-4 rounded-lg text-blue-700 space-y-1">
+                  <p className="text-blue-800 font-semibold mb-2">Starting April 8th</p>
+                  <p><strong>Format:</strong> Coed 11v11</p>
+                  <p><strong>Location:</strong> TBD</p>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-shadow duration-300 border-blue-200">
+              <CardHeader>
+                <Trophy className="w-16 h-16 text-blue-600 mx-auto mb-4" />
+                <CardTitle className="text-xl text-blue-700">Saturday Coed Casual</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="bg-blue-50 p-4 rounded-lg text-blue-700 space-y-1">
+                  <p className="text-blue-800 font-semibold mb-2">Starting April 10th</p>
+                  <p><strong>Format:</strong> Coed 11v11</p>
+                  <p><strong>Location:</strong> TBD</p>
+                </div>
               </CardContent>
             </Card>
           </div>
